@@ -1,0 +1,41 @@
+# Thư mục chứa các gói phụ thuộc Node.js
+node_modules/
+
+# Thư mục đầu ra sau khi build bằng Vite
+dist/
+dist-ssr/
+
+# Các tệp biến môi trường (chứa thông tin nhạy cảm như API key)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Tệp nhật ký (logs) từ npm, yarn, pnpm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tệp và thư mục từ các trình chỉnh sửa mã (editor)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Tệp do hệ điều hành tạo ra
+.DS_Store
+Thumbs.db
+
+# Thư mục bộ nhớ đệm (cache)
+.eslintcache
+.stylelintcache
+.vite/
+
+# Thư mục báo cáo kiểm thử (test coverage)
+coverage/
+
